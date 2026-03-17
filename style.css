@@ -1,0 +1,345 @@
+* {
+  padding: 0;
+  margin: 0;
+  border-radius: 0px;
+  border: 0;
+  text-decoration: none;
+}
+
+body {
+  width: 100%;
+  background-color: #151515;
+  color: #FFFFFF;
+}
+body header {
+  display: flex;
+  flex-direction: column;
+}
+body header nav {
+  padding: 40px 80px;
+  display: flex;
+  flex-direction: row;
+  gap: 40px;
+  align-items: center;
+}
+body header nav li {
+  width: 80%;
+  display: flex;
+  justify-content: space-between;
+  list-style: none;
+}
+body header nav li ul {
+  cursor: pointer;
+}
+body header nav li ul a {
+  font-family: "Inter", sans-serif;
+  font-size: 24px;
+}
+body header nav img {
+  width: 20%;
+  justify-content: center;
+}
+body header .banner {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 40px;
+  background: url(./src/image/Frame\ 137.png) no-repeat;
+  background-size: cover;
+  padding: 160px 40px;
+}
+body header .banner button {
+  padding: 12px 16px;
+  border-radius: 10px;
+  font-size: 24px;
+  transition: all 0.3s;
+}
+body header .banner .sign-up {
+  background-color: #C070F5;
+  color: #FFFFFF;
+}
+body header .banner button:hover {
+  background-color: #C070F5;
+  color: #FFFFFF;
+  transform: translateY(-10px);
+}
+body header .banner .sign-up:hover {
+  background-color: #151515;
+}
+body section .container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+body section .container .block-1 {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  align-items: center;
+  padding: 86px 130px;
+}
+body section .container .block-1 h1 {
+  font-size: 40px;
+}
+body section .container .block-1 .info-block {
+  width: 100%;
+  display: flex;
+  gap: 118px;
+  align-items: stretch;
+}
+body section .container .block-1 .info-block .card {
+  flex: 1 1 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 30px;
+  padding: 28px 27px;
+  background-color: #2C2C2C;
+  border-radius: 25px;
+}
+body section .container .block-1 .info-block .card img {
+  width: 56px;
+  height: 71px;
+}
+body section .container .block-2 {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  align-items: center;
+  padding: 84px 0;
+  gap: 68px;
+}
+body section .container .block-2 .info-block {
+  display: flex;
+  flex-direction: row;
+}
+body section .container .block-2 .info-block .card {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+body section .container .block-2 button {
+  padding: 15px 21px;
+  background-color: #8137E0;
+  color: #FFFFFF;
+  border-radius: 10px;
+  font-size: 32px;
+}
+body section .container .block-3 {
+  display: flex;
+  flex-direction: column;
+  background-color: #4F1C91;
+  padding: 120px 198px;
+  align-items: center;
+  gap: 37px;
+}
+body section .container .block-3 h2 {
+  font-size: 64px;
+}
+body section .container .block-3 p {
+  font-size: 36px;
+}
+body section .container .block-3 button {
+  padding: 15px 21px;
+  background-color: #FFFFFF;
+  color: #8137E0;
+  border-radius: 10px;
+  font-size: 32px;
+}
+body section .container .block-4 {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 80px 100px;
+  gap: 84px;
+}
+body section .container .block-4 h2 {
+  font-size: 70px;
+  color: #8137E0;
+  text-align: center;
+}
+body section .container .block-4 .info-block {
+  display: flex;
+  flex-direction: column;
+  gap: 84px;
+}
+body section .container .block-4 .info-block h3 {
+  font-size: 48px;
+  color: #FFFFFF;
+}
+body section .container .block-4 .info-block .info {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+body section .container .block-5 {
+  display: flex;
+  flex-direction: column;
+  padding: 80px 100px;
+}
+body section .container .block-5 h2 {
+  font-size: 48px;
+  color: #FFFFFF;
+  text-align: center;
+}
+body section .container .block-5 .info-block {
+  display: flex;
+  flex-direction: row;
+  padding: 34px 63px;
+  gap: 66px;
+}
+body section .container .block-5 .info-block .card {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+body section .container .block-5 .info-block .card h3 {
+  font-size: 48px;
+  color: #FFFFFF;
+}
+body section .container .block-5 .info-block .card p {
+  font-size: 24px;
+  color: #FFFFFF;
+}
+body section .container .block-5 .info-block .card img {
+  width: -moz-fit-content;
+  width: fit-content;
+}
+body section .container .block-6 {
+  display: flex;
+  flex-direction: row;
+  background-color: #9747FF;
+  padding: 93px 200px;
+  gap: 90px;
+  justify-content: center;
+}
+body section .container .block-6 p {
+  font-size: 48px;
+  color: #FFFFFF;
+}
+body section .container .block-7 {
+  display: flex;
+  flex-direction: column;
+  padding: 94px 200px;
+  align-items: center;
+  gap: 94px;
+}
+body section .container .block-7 h2 {
+  font-size: 54px;
+  color: #FFFFFF;
+  text-align: center;
+}
+body section .container .block-7 p {
+  font-size: 32px;
+  color: #FFFFFF;
+}
+body section .container .block-8 {
+  display: flex;
+  flex-direction: column;
+  padding: 100px 200px;
+  align-items: center;
+  background-color: #A057FF;
+}
+body section .container .block-8 h2 {
+  font-size: 64px;
+  color: #FFFFFF;
+}
+body section .container .block-8 p {
+  font-size: 36px;
+  color: #FFFFFF;
+}
+body section .container .block-9 {
+  display: flex;
+  flex-direction: column;
+  padding: 100px 200px;
+  gap: 58px;
+}
+body section .container .block-9 .block-day {
+  display: flex;
+  flex-direction: row;
+  gap: 13px;
+}
+body section .container .block-9 .block-day button {
+  border-radius: 15px;
+  padding: 19px 25px;
+  background-color: #2C2C2C;
+  color: #8D8D8D;
+  font-size: 17px;
+}
+body section .container .block-9 .block-raspisanie {
+  display: flex;
+  flex-direction: column;
+  gap: 58px;
+}
+body section .container .block-9 .block-raspisanie .card {
+  display: flex;
+  flex-direction: row;
+  padding: 36px 65px;
+  background-color: #222222;
+  border-radius: 30px;
+  justify-content: space-between;
+}
+body section .container .block-9 .block-raspisanie .card .left {
+  display: flex;
+  flex-direction: column;
+  gap: 19px;
+}
+body section .container .block-9 .block-raspisanie .card .left img {
+  size: fit-content;
+}
+body section .container .block-9 .block-raspisanie .card .left .head {
+  display: flex;
+  flex-direction: row;
+  gap: 34px;
+}
+body section .container .block-10 {
+  display: flex;
+  flex-direction: column;
+  padding: 100px 300px;
+  gap: 50px;
+}
+body section .container .block-11 {
+  display: flex;
+  flex-direction: column;
+  padding: 108px 270px;
+}
+body section .container .block-11 .galery-img {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+body section .container .block-12 {
+  display: flex;
+  flex-direction: column;
+  padding: 73px 500px;
+  background-color: #8137E0;
+  gap: 34px;
+  align-items: center;
+}
+body section .container .block-12 h2 {
+  font-size: 64px;
+}
+body section .container .block-12 p {
+  font-size: 32px;
+}
+body section .container .block-12 button {
+  padding: 16px 25px;
+  border-radius: 20px;
+  background-color: rgba(0, 0, 0, 0.2);
+  color: #FFFFFF;
+}
+body footer {
+  display: flex;
+  flex-direction: column;
+}
+body footer .info {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  padding: 108px 178px;
+}
+body footer p {
+  text-align: center;
+}/*# sourceMappingURL=style.css.map */
